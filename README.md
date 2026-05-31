@@ -2,56 +2,43 @@
 
 ### 关于我
 
-#### 博客：<https://ye-guan-xing.github.io/>
-
-- 专注于前端、后端和 AI 应用落地的全栈开发者
-
-    *“热爱于解决问题，因伟大并非天成。”*
->
-> *有 Bug？那不叫 Bug，那叫特性。*
->
-> *“为什么这个 PR 只改了一行？” 别问，问就是重构。*
+- 专注于 嵌入式 和 ROS 应用落地的全栈开发者
 
 ### 🛠 技术栈
 
 - 💻 &#160;
+![C](https://img.shields.io/badge/-C-333333?style=flat&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=c%2B%2B&logoColor=00599C)
 ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript&logoColor=F7DF1E)
-
-- 🌐 &#160;
-![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css3&logoColor=1572B6)
-[![Vue 3](https://img.shields.io/badge/Vue%203-333333?logo=vue.js&logoColor=white)](https://vuejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-333333?logo=vite&logoColor=white)](https://vitejs.dev/)
-![Webpack](https://img.shields.io/badge/-Webpack-333333?style=flat&logo=webpack&logoColor=8DD6F9)
-![Next.js](https://img.shields.io/badge/-Next.js-333333?style=flat&logo=next.js&logoColor=white)
-![UniApp](https://img.shields.io/badge/-UniApp-333333?style=flat&logoColor=white)
-![WeChat Mini Program](https://img.shields.io/badge/-Mini%20Program-333333?style=flat&logo=wechat&logoColor=07C160)
-
-- ⚙️ &#160;
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/-Express-333333?style=flat&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-333333?style=flat&logo=nestjs&logoColor=E0234E)
-![Axios](https://img.shields.io/badge/-Axios-333333?style=flat&logo=axios&logoColor=5A29E4)
-![REST API](https://img.shields.io/badge/-REST%20API-333333?style=flat)
-
-- 🛢 &#160;
-![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql&logoColor=4479A1)
-![Redis](https://img.shields.io/badge/-Redis-333333?style=flat&logo=redis&logoColor=DC382D)
+![Shell Script](https://img.shields.io/badge/-Shell-333333?style=flat&logo=gnu-bash&logoColor=4EAA25)
 
 - 🤖 &#160;
-![LangChain](https://img.shields.io/badge/-LangChain-333333?style=flat&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-333333?style=flat&logoColor=white)
-![Claude Code](https://img.shields.io/badge/-Claude%20Code-333333?style=flat)
-![Cursor](https://img.shields.io/badge/-Cursor-333333?style=flat)
+![ROS 2](https://img.shields.io/badge/-ROS%202-333333?style=flat&logo=ros&logoColor=22314E)
+![micro-ROS](https://img.shields.io/badge/-micro--ROS-333333?style=flat&logo=ros&logoColor=22314E)
+![Nav2](https://img.shields.io/badge/-Nav2-333333?style=flat&logo=ros&logoColor=22314E)
+![SLAM Toolbox](https://img.shields.io/badge/-SLAM%20Toolbox-333333?style=flat&logo=ros&logoColor=22314E)
+![YOLOv8](https://img.shields.io/badge/-YOLOv8-333333?style=flat&logo=ultralytics&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-OpenCV-333333?style=flat&logo=opencv&logoColor=5C3EE8)
+![EKF](https://img.shields.io/badge/-EKF-333333?style=flat&logo=mathworks&logoColor=white)
 
-🔧 &#160;
+- ⚙️ &#160;
+![FreeRTOS](https://img.shields.io/badge/-FreeRTOS-333333?style=flat&logo=freertos&logoColor=white)
+![STM32](https://img.shields.io/badge/-STM32-333333?style=flat&logo=stmicroelectronics&logoColor=03234B)
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-333333?style=flat&logo=raspberrypi&logoColor=A22846)
+![PID Control](https://img.shields.io/badge/-PID%20Control-333333?style=flat)
+![UART/I2C/SPI](https://img.shields.io/badge/-UART%2FI2C%2FSPI-333333?style=flat)
+
+- 🛰 &#160;
+![Linux](https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux&logoColor=FCC624)
+![DDS](https://img.shields.io/badge/-DDS-333333?style=flat&logo=eclipse-ditto&logoColor=white)
+![CMake](https://img.shields.io/badge/-CMake-333333?style=flat&logo=cmake&logoColor=064F8C)
+![Gazebo](https://img.shields.io/badge/-Gazebo-333333?style=flat&logo=gazebo&logoColor=white)
+
+- 🔧 &#160;
 ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git&logoColor=F05032)
 ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux&logoColor=FCC624)
+![Cross Compile](https://img.shields.io/badge/-Cross%20Compile-333333?style=flat)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-333333?style=flat&logo=githubactions&logoColor=2088FF)
-![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown&logoColor=white)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ye-guan-xing/YE-guan-xing/output/github-snake-dark.svg" />
